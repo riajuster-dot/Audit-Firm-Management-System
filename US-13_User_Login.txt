@@ -21,10 +21,12 @@ Implementation Scope:
 
 Current Status:
 - Login Page UI designed in Figma.
-- Username and password fields designed.
+- Username and password entry simulated.
 - Role selection designed for CEO, Manager, and Auditor.
-- Prototype navigation simulation in progress.
-
+- CEO Dashboard integrated with the Login Page.
+- CEO login and logout simulation completed and tested.
+- Manager and Auditor Dashboard integration pending.
+- Overall prototype testing in progress.
 
 Note:
 This file is a placeholder for user story simulation and GitHub workflow demonstration. Actual database integration and authentication are not implemented.

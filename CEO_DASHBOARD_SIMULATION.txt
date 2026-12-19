@@ -1,0 +1,46 @@
+SMART AUDIT FIRM MANAGEMENT SYSTEM
+
+CEO Dashboard Simulation
+
+User Story ID: To be confirmed
+Assigned Member: Sarafat Hossain
+Branch: feature/ceo-dashboard
+Date: 17 December 2026
+
+USER STORY
+
+As a CEO, I want to access a dashboard that displays audit projects, employee information, project progress, and audit reports so that I can monitor and manage the overall activities of the audit firm.
+
+DASHBOARD FEATURES
+
+1. Dashboard Overview
+2. Total Users and Total Projects
+3. Active and Completed Audits
+4. Audit Project Overview
+5. Employee Overview
+6. Audit Reports
+7. Sidebar Navigation
+8. Logout Button
+
+SIMULATION WORKFLOW
+
+1. The CEO accesses the Login Page.
+2. The CEO selects the appropriate role and logs in.
+3. The prototype navigates to the CEO Dashboard.
+4. The CEO views dashboard information and audit summaries.
+5. The CEO clicks the Logout button.
+6. The prototype returns to the Login Page.
+
+IMPLEMENTATION STATUS
+
+- CEO Dashboard Figma design completed.
+- Dashboard summary cards completed.
+- Audit Project Overview completed.
+- Employee Overview completed.
+- Audit Reports section completed.
+- Login and Logout navigation integrated by Ria.
+- Final prototype testing pending.
+
+IMPLEMENTATION SCOPE
+
+This file documents the CEO Dashboard Figma design and prototype simulation. Dashboard values are sample data. Actual C# functionality and database integration are not implemented by this file.

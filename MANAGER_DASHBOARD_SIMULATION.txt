@@ -1,0 +1,29 @@
+SMART AUDIT FIRM MANAGEMENT SYSTEM
+MANAGER DASHBOARD SIMULATION DOCUMENTATION
+Prepared by: Sidratul Montaha
+Module: Manager Dashboard
+Branch: feature/manager-dashboard
+Overview
+The Manager Dashboard is designed to help managers monitor audit projects, assign tasks, and review project progress through a simple and user-friendly interface.
+Dashboard Features
+Sidebar Navigation
+Dashboard Header
+Audit Project Management
+Task Assignment
+Project Progress and Reports
+Logout Button
+Simulation Process
+The manager views the dashboard.
+The manager reviews audit project information.
+The manager views task assignments.
+The manager monitors project progress.
+The manager reviews project reports.
+The logout option is represented in the interface.
+Figma Design
+The Manager Dashboard UI has been designed and reviewed in Figma. The design follows the common layout and colour scheme of the Smart Audit Firm Management System.
+Simulation Scope
+The dashboard uses sample data to demonstrate the proposed system functionality. No actual backend, database, authentication, or functional coding is implemented in this simulation.
+Testing and Review
+The dashboard layout and visual components have been reviewed. Final interactive prototype testing is pending confirmation.
+Conclusion
+The Manager Dashboard simulation demonstrates how managers can manage audit projects, review task assignments, and monitor project progress through an organised dashboard interface.

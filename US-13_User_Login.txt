@@ -1,0 +1,32 @@
+Project: Smart Audit Firm Management System
+User Story ID: US-13
+User Story Title: User Login
+Assigned Member: Ria Juster
+Branch: feature/login
+
+User Story:
+As a registered user (CEO, Manager, or Auditor), I want to log in using my username and password so that I can access my respective dashboard.
+
+Acceptance Criteria:
+1. The login page contains username and password fields.
+2. Users can select their respective roles.
+3. A successful login leads to the appropriate dashboard.
+
+
+Implementation Scope:
+- Figma Login Page Design
+- Role Selection
+- Prototype Navigation Simulation
+
+
+Current Status:
+- Login Page UI designed in Figma.
+- Username and password entry simulated.
+- Role selection designed for CEO, Manager, and Auditor.
+- CEO Dashboard integrated with the Login Page.
+- CEO login and logout simulation completed and tested.
+- Manager and Auditor Dashboard integration pending.
+- Overall prototype testing in progress.
+
+Note:
+This file is a placeholder for user story simulation and GitHub workflow demonstration. Actual database integration and authentication are not implemented.
